@@ -38,6 +38,7 @@
 		8AF2618E30C0595300840803 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF2618C30C0595300840803 /* CalendarView.swift */; };
 		8AF2619430C0598500840803 /* CalendarHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF2619330C0598500840803 /* CalendarHeaderView.swift */; };
 		8AF261A230C05BE100840803 /* MonthNavigationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF261A130C05BE100840803 /* MonthNavigationView.swift */; };
+		8AF261B030C0673800840803 /* CalendarDayCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF261AF30C0673800840803 /* CalendarDayCell.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -92,6 +93,7 @@
 		8AF2618C30C0595300840803 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
 		8AF2619330C0598500840803 /* CalendarHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarHeaderView.swift; sourceTree = "<group>"; };
 		8AF261A130C05BE100840803 /* MonthNavigationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthNavigationView.swift; sourceTree = "<group>"; };
+		8AF261AF30C0673800840803 /* CalendarDayCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarDayCell.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -322,6 +324,7 @@
 			children = (
 				8AF2619330C0598500840803 /* CalendarHeaderView.swift */,
 				8AF261A130C05BE100840803 /* MonthNavigationView.swift */,
+				8AF261AF30C0673800840803 /* CalendarDayCell.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -470,6 +473,7 @@
 			files = (
 				8A61BECE300944E90038A472 /* NotificationButton.swift in Sources */,
 				8AF261A230C05BE100840803 /* MonthNavigationView.swift in Sources */,
+				8AF261B030C0673800840803 /* CalendarDayCell.swift in Sources */,
 				8A61BE833006B0010038A472 /* Color+Hex.swift in Sources */,
 				8ABE263E303E1AA3007F108C /* HealthyActionsCard.swift in Sources */,
 				8AF26178309A1DD100840803 /* QuickActionsSection.swift in Sources */,
