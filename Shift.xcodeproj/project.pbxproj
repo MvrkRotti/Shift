@@ -22,7 +22,6 @@
 		8A61BE7530054D590038A472 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A61BE7430054D590038A472 /* DashboardViewModel.swift */; };
 		8A61BE833006B0010038A472 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A61BE813006B0010038A472 /* Color+Hex.swift */; };
 		8A61BEB8300942A20038A472 /* FeaturesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A61BEB7300942A20038A472 /* FeaturesView.swift */; };
-		8A61BEBA300942AE0038A472 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A61BEB9300942AE0038A472 /* CalendarView.swift */; };
 		8A61BEBC300942B50038A472 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A61BEBB300942B50038A472 /* StatisticsView.swift */; };
 		8A61BEBE300942BC0038A472 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A61BEBD300942BC0038A472 /* ProfileView.swift */; };
 		8A61BECC300944C80038A472 /* GreetingHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A61BECB300944C80038A472 /* GreetingHeader.swift */; };
@@ -36,6 +35,8 @@
 		8AF26174309A17EE00840803 /* QuickAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF26173309A17EE00840803 /* QuickAction.swift */; };
 		8AF26176309A1AD400840803 /* QuickActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF26175309A1AD400840803 /* QuickActionButton.swift */; };
 		8AF26178309A1DD100840803 /* QuickActionsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF26177309A1DD100840803 /* QuickActionsSection.swift */; };
+		8AF2618E30C0595300840803 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF2618C30C0595300840803 /* CalendarView.swift */; };
+		8AF2619430C0598500840803 /* CalendarHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF2619330C0598500840803 /* CalendarHeaderView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -74,7 +75,6 @@
 		8A61BE7430054D590038A472 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
 		8A61BE813006B0010038A472 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
 		8A61BEB7300942A20038A472 /* FeaturesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeaturesView.swift; sourceTree = "<group>"; };
-		8A61BEB9300942AE0038A472 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
 		8A61BEBB300942B50038A472 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
 		8A61BEBD300942BC0038A472 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
 		8A61BECB300944C80038A472 /* GreetingHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GreetingHeader.swift; sourceTree = "<group>"; };
@@ -88,6 +88,8 @@
 		8AF26173309A17EE00840803 /* QuickAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAction.swift; sourceTree = "<group>"; };
 		8AF26175309A1AD400840803 /* QuickActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickActionButton.swift; sourceTree = "<group>"; };
 		8AF26177309A1DD100840803 /* QuickActionsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickActionsSection.swift; sourceTree = "<group>"; };
+		8AF2618C30C0595300840803 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		8AF2619330C0598500840803 /* CalendarHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarHeaderView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -169,9 +171,9 @@
 		8A61BE36300544670038A472 /* Features */ = {
 			isa = PBXGroup;
 			children = (
+				8AF2618D30C0595300840803 /* Calendar */,
 				8A61BE44300545850038A472 /* Dashboard */,
 				8A61BEB7300942A20038A472 /* FeaturesView.swift */,
-				8A61BEB9300942AE0038A472 /* CalendarView.swift */,
 				8A61BEBB300942B50038A472 /* StatisticsView.swift */,
 				8A61BEBD300942BC0038A472 /* ProfileView.swift */,
 			);
@@ -294,6 +296,31 @@
 				8A61BE813006B0010038A472 /* Color+Hex.swift */,
 			);
 			path = Extensions;
+			sourceTree = "<group>";
+		};
+		8AF2618D30C0595300840803 /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				8AF2619130C0597000840803 /* View */,
+				8AF2619230C0597000840803 /* Components */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+		8AF2619130C0597000840803 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				8AF2618C30C0595300840803 /* CalendarView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		8AF2619230C0597000840803 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				8AF2619330C0598500840803 /* CalendarHeaderView.swift */,
+			);
+			path = Components;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -450,7 +477,6 @@
 				8AF26176309A1AD400840803 /* QuickActionButton.swift in Sources */,
 				8A61BE7530054D590038A472 /* DashboardViewModel.swift in Sources */,
 				8A61BEBC300942B50038A472 /* StatisticsView.swift in Sources */,
-				8A61BEBA300942AE0038A472 /* CalendarView.swift in Sources */,
 				8A61BE5930054A0E0038A472 /* Radius.swift in Sources */,
 				8AF2614B3097AFEE00840803 /* QuoteCard.swift in Sources */,
 				8A61BE55300547110038A472 /* Typography.swift in Sources */,
@@ -460,7 +486,9 @@
 				8A61BE40300544670038A472 /* Item.swift in Sources */,
 				8A61BE57300549A20038A472 /* Spacing.swift in Sources */,
 				8ABE263C303E19EA007F108C /* AlcoholFreeStreakCard.swift in Sources */,
+				8AF2619430C0598500840803 /* CalendarHeaderView.swift in Sources */,
 				8A61BECC300944C80038A472 /* GreetingHeader.swift in Sources */,
+				8AF2618E30C0595300840803 /* CalendarView.swift in Sources */,
 				8A61BE41300544670038A472 /* ShiftApp.swift in Sources */,
 				8A61BE6B30054B820038A472 /* AppCard.swift in Sources */,
 				8A61BE4B300545E20038A472 /* RootView.swift in Sources */,
